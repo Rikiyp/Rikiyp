@@ -1,4 +1,12 @@
+<div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=200&section=header&text=Riki&fontSize=58&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20Web%20%7C%20Computer%20Vision%20%7C%20AI%20Automation&descSize=15&descAlignY=58&descColor=cbd5e1" alt="Header Banner" />
+
+  <a href="https://github.com/Rikiyp">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Full-Stack+Web+Engineering+(TypeScript+%C2%B7+React+%C2%B7+Laravel);Computer+Vision+%26+Deep+Learning+(PyTorch+%C2%B7+YOLOv8+%C2%B7+OpenCV);High-Volume+Local-First+Data+%26+Document+Processing;Workflow+Automation%2C+Data+Analytics+%26+Applied+AI" alt="Typing SVG" />
+  </a>
+</div>
+
+<br />
 
 ### About Me
 
