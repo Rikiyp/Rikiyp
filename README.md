@@ -55,14 +55,9 @@ Software developer focused on building **fast, reliable, and privacy-first web a
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rikiyp&theme=tokyonight&hide_border=true&background=0F172A&ring=3B82F6&fire=60A5FA&currStreakLabel=93C5FD" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Rikiyp&theme=tokyonight&hide_border=true&background=0F172A&ring=3B82F6&fire=60A5FA&currStreakLabel=93C5FD" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rikiyp&layout=compact&hide_border=true&bg_color=0f172a&title_color=60a5fa&text_color=cbd5e1" alt="Top Languages" />
   <br />
   <br />
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rikiyp&bg_color=0f172a&color=94a3b8&line=3b82f6&point=60a5fa&area=true&area_color=1e3a8a&hide_border=true" alt="GitHub Activity Graph" />
-</div>
-
-<br />
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e293b,100:0f172a&height=100&section=footer" alt="Footer Banner" />
+  <img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rikiyp&theme=tokyonight" alt="GitHub Profile Summary & Activity Graph" />
 </div>
