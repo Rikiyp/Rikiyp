@@ -1,21 +1,3 @@
-
-
-### 1. Header — `assets/header.svg`
-![Header Minimalist](C:/Users/rikiy/.gemini/antigravity/brain/530aa912-7d03-4519-b9af-e8faf19cee95/github-profile/assets/header.svg)
-
-### 2. Core Practice Grid — `assets/practice.svg`
-![Core Practice Grid](C:/Users/rikiy/.gemini/antigravity/brain/530aa912-7d03-4519-b9af-e8faf19cee95/github-profile/assets/practice.svg)
-
----
-
-## Cara Pasang (2 Langkah)
-
-1. Buka repo profil **`https://github.com/Rikiyp/Rikiyp`**, upload folder `assets/` dari:
-   `C:/Users/rikiy/.gemini/antigravity/brain/530aa912-7d03-4519-b9af-e8faf19cee95/github-profile/assets/`
-   *(hanya berisi `header.svg` dan `practice.svg` — hapus file SVG lama jika sebelumnya sempat diupload)*.
-2. Ganti isi `README.md` di `Rikiyp/Rikiyp` dengan kode di bawah, lalu **Commit changes**:
-
-```markdown
 <p align="center">
   <img src="./assets/header.svg" alt="Rikiyp — Software Engineering & Applied AI" width="100%" />
 </p>
@@ -47,4 +29,3 @@
 <p align="center">
   <sub>Rikiyp — Software Engineering &amp; Applied AI · Indonesia</sub>
 </p>
-```
