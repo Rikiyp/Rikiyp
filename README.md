@@ -1,13 +1,4 @@
-# Redesign Minimalist Editorial — `Rikiyp/README.md`
 
-Versi ini memangkas semua elemen ramai/neon/terminal alay dan beralih ke gaya **monokrom Swiss-editorial** (terinspirasi estetika Vercel & Linear):
-- **Palet tenang & mahal:** Matte obsidian (`#09090B`), garis hairline `1px` (`#27272A` / `#1F1F23`), tipografi bersih putih–abu-abu presisi.
-- **Zero gimmick:** Tanpa glow neon, tanpa radar/animasi berlebihan, tanpa badge warna-warni, tanpa widget streak pihak ketiga.
-- **Hanya 2 file SVG kustom** yang di-host di repo `Rikiyp/Rikiyp` sendiri (anti broken image & tanpa menyebut proyek privat/RS).
-
----
-
-## Pratinjau Visual
 
 ### 1. Header — `assets/header.svg`
 ![Header Minimalist](C:/Users/rikiy/.gemini/antigravity/brain/530aa912-7d03-4519-b9af-e8faf19cee95/github-profile/assets/header.svg)
