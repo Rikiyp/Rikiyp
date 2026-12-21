@@ -1,69 +1,59 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=200&section=header&text=Rikiyp&fontSize=58&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20Web%20%7C%20Computer%20Vision%20%7C%20AI%20Automation&descSize=15&descAlignY=58&descColor=cbd5e1" alt="Header Banner" />
+# Redesign Minimalist Editorial — `Rikiyp/README.md`
 
-  <a href="https://github.com/Rikiyp">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Full-Stack+Web+Engineering+(TypeScript+%C2%B7+React+%C2%B7+Laravel);Computer+Vision+%26+Deep+Learning+(PyTorch+%C2%B7+YOLOv8+%C2%B7+OpenCV);High-Volume+Local-First+Data+%26+Document+Processing;Workflow+Automation%2C+Data+Analytics+%26+Applied+AI" alt="Typing SVG" />
-  </a>
-</div>
-
-<br />
-
-### About Me
-
-Software developer focused on building **fast, reliable, and privacy-first web applications**, **computer vision models**, and **data-driven automation tools**. I bridge full-stack engineering with applied AI to turn complex, repetitive operational workflows into clean, high-performance software.
+Versi ini memangkas semua elemen ramai/neon/terminal alay dan beralih ke gaya **monokrom Swiss-editorial** (terinspirasi estetika Vercel & Linear):
+- **Palet tenang & mahal:** Matte obsidian (`#09090B`), garis hairline `1px` (`#27272A` / `#1F1F23`), tipografi bersih putih–abu-abu presisi.
+- **Zero gimmick:** Tanpa glow neon, tanpa radar/animasi berlebihan, tanpa badge warna-warni, tanpa widget streak pihak ketiga.
+- **Hanya 2 file SVG kustom** yang di-host di repo `Rikiyp/Rikiyp` sendiri (anti broken image & tanpa menyebut proyek privat/RS).
 
 ---
 
-### Core Capabilities
+## Pratinjau Visual
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Full-Stack Web Engineering</h4>
-      Designing responsive single-page applications (<b>TypeScript</b>, <b>React</b>, <b>Vite</b>, <b>Tailwind CSS</b>) and full-stack multi-role platforms (<b>Laravel</b>, <b>PHP</b>, <b>MySQL</b>, <b>Alpine.js</b>) backed by clean architecture and automated testing.
-    </td>
-    <td width="50%" valign="top">
-      <h4>Computer Vision &amp; Applied AI</h4>
-      Training, benchmarking, and deploying deep learning vision pipelines with <b>PyTorch</b>, <b>YOLOv8</b>, <b>SAHI</b>, and <b>OpenCV</b> for real-time object detection, instance segmentation, and automated visual inspection.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Data Engineering &amp; Document Pipelines</h4>
-      Building memory-safe, local-first browser engines and Python analytics dashboards (<b>Pandas</b>, <b>Streamlit</b>, <b>PDF.js</b>, <b>IndexedDB</b>) for auditing large spreadsheets, structured exports, and gigabyte-scale PDF batches.
-    </td>
-    <td width="50%" valign="top">
-      <h4>Real-Time Sync &amp; Edge Delivery</h4>
-      Architecting configurable rule engines, privacy-aware real-time collaboration (<b>Firebase Firestore</b>), automated CI/CD workflows (<b>GitHub Actions</b>), and global edge deployments on <b>Cloudflare Pages</b>.
-    </td>
-  </tr>
-</table>
+### 1. Header — `assets/header.svg`
+![Header Minimalist](C:/Users/rikiy/.gemini/antigravity/brain/530aa912-7d03-4519-b9af-e8faf19cee95/github-profile/assets/header.svg)
+
+### 2. Core Practice Grid — `assets/practice.svg`
+![Core Practice Grid](C:/Users/rikiy/.gemini/antigravity/brain/530aa912-7d03-4519-b9af-e8faf19cee95/github-profile/assets/practice.svg)
 
 ---
 
-### Tech Stack & Tooling
+## Cara Pasang (2 Langkah)
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,php,react,laravel,vite,tailwind,alpinejs&perline=9" alt="Languages and Web Frameworks" />
-  <br />
-  <br />
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,nodejs,mysql,firebase,cloudflare,git,github,githubactions&perline=9" alt="AI, Data, Cloud and DevOps" />
-</div>
+1. Buka repo profil **`https://github.com/Rikiyp/Rikiyp`**, upload folder `assets/` dari:
+   `C:/Users/rikiy/.gemini/antigravity/brain/530aa912-7d03-4519-b9af-e8faf19cee95/github-profile/assets/`
+   *(hanya berisi `header.svg` dan `practice.svg` — hapus file SVG lama jika sebelumnya sempat diupload)*.
+2. Ganti isi `README.md` di `Rikiyp/Rikiyp` dengan kode di bawah, lalu **Commit changes**:
+
+```markdown
+<p align="center">
+  <img src="./assets/header.svg" alt="Rikiyp — Software Engineering & Applied AI" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/practice.svg" alt="Core Engineering Practice" width="100%" />
+</p>
+
+#### Selected Work
+
+| Repository | Area | Overview |
+| :--- | :--- | :--- |
+| **[coffee-grading-SCA](https://github.com/Rikiyp/coffee-grading-SCA)** | Computer Vision | Automated green coffee bean defect detection and SCA grading with YOLOv8, SAHI, and PyTorch. |
+| **[pose_estimation](https://github.com/Rikiyp/pose_estimation)** | Computer Vision | Real-time human keypoint tracking and posture analysis pipeline in Python and OpenCV. |
+| **[LensMart](https://github.com/Rikiyp/LensMart)** | Full-Stack Web | Multi-role optical e-commerce platform built with Laravel, MySQL, Tailwind CSS, and Alpine.js. |
+| **[Project_Analysis_Data](https://github.com/Rikiyp/Project_Analysis_Data)** | Data Engineering | Exploratory analysis, feature pipelines, and visual reporting using Python and Pandas. |
+
+#### Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript, Python, PHP, SQL, JavaScript |
+| **Web** | React, Vite, Tailwind CSS, Laravel, Alpine.js |
+| **Vision & AI** | PyTorch, YOLOv8, SAHI, OpenCV, MediaPipe |
+| **Data & Infra** | Pandas, PDF.js, IndexedDB, MySQL, Firebase, Vitest, GitHub Actions, Cloudflare |
 
 ---
 
-### GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=Rikiyp&theme=tokyonight&hide_border=true&background=0F172A&ring=3B82F6&fire=60A5FA&currStreakLabel=93C5FD" alt="GitHub Streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rikiyp&layout=compact&hide_border=true&bg_color=0f172a&title_color=60a5fa&text_color=cbd5e1" alt="Top Languages" />
-  <br />
-  <br />
-  <img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rikiyp&theme=tokyonight" alt="GitHub Profile Summary and Activity Graph" />
-</div>
-
-<br />
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e293b,100:0f172a&height=100&section=footer" alt="Footer Banner" />
-</div>
+<p align="center">
+  <sub>Rikiyp — Software Engineering &amp; Applied AI · Indonesia</sub>
+</p>
+```
