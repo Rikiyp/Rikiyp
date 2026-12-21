@@ -1,22 +1,17 @@
-<br />
+<p align="center">
+  <img src="./assets/banner.png" alt="Rikiyp — Full-Stack Web, Computer Vision, and Applied AI" width="100%" />
+</p>
 
-## Rikiyp
+<br />
 
 Software engineer focused on **full-stack web systems**, **computer vision**, and **local-first automation**.  
-I build fast, reliable tools that turn complex operational workflows into clean software.
-
-<sub>Indonesia · UTC+7 &nbsp;&nbsp;/&nbsp;&nbsp; Full-Stack Web · Applied AI · Data Engineering</sub>
+Turning complex operational workflows into fast, clean, reliable software.
 
 <br />
 
----
-
-#### What I Build
-
-- **Full-Stack Web Engineering** — Responsive SPAs and multi-role platforms built with strict TypeScript, React, Vite, Tailwind CSS, and Laravel.
-- **Computer Vision & Applied AI** — Deep-learning detection, instance segmentation, pose tracking, and visual grading pipelines using PyTorch, YOLOv8, SAHI, and OpenCV.
-- **Local-First Data & Document Engines** — Memory-safe browser and Python pipelines for auditing large spreadsheets, analytics, and high-volume PDFs without server bottlenecks.
-- **Realtime Sync & Edge Delivery** — Configurable rule engines, encrypted collaboration, automated CI/CD workflows, and edge deployments on Cloudflare.
+<p align="center">
+  <img src="./assets/practice.svg" alt="Core Engineering Practice" width="100%" />
+</p>
 
 <br />
 
@@ -59,4 +54,6 @@ I build fast, reliable tools that turn complex operational workflows into clean 
 
 ---
 
-<sub>Rikiyp &nbsp;·&nbsp; Software Engineering &amp; Applied AI</sub>
+<p align="center">
+  <sub>Rikiyp &nbsp;·&nbsp; Software Engineering &amp; Applied AI &nbsp;·&nbsp; Indonesia (UTC+7)</sub>
+</p>
